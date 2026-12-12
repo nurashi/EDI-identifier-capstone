@@ -1,0 +1,7 @@
+.ai-log.md
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.~lock.*
+defence-notes.md
