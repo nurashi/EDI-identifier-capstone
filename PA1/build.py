@@ -22,9 +22,9 @@ NS = ('xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" '
 
 def front_matter(md):
     lines = md.split("\n")
-    if lines[0].strip() != "---":
-        raise SystemExit("front matter with the title page is missing")
-    end = lines.index("---", 1)
+    if lines[0].strip() != "<!--":
+        raise SystemExit("title page comment is missing")
+    end = lines.index("-->", 1)
     title, toc = [], True
     for line in lines[1:end]:
         style, _, text = line.partition(":")

@@ -1,4 +1,4 @@
----
+<!--
 TOC: no
 TitleSmall: ASTANA IT UNIVERSITY
 TitleSmall: School of Software Engineering
@@ -14,7 +14,7 @@ TitleRight: Repository: https://github.com/nurashi/EDI-identifier
 TitleRight: Task board: https://edi-ide.youtrack.cloud/agiles/204-1/current
 Spacer:
 TitleSmall: Astana, 2026
----
+-->
 
 # Project charter
 

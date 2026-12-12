@@ -1,4 +1,4 @@
----
+<!--
 TitleSmall: ASTANA IT UNIVERSITY
 TitleSmall: School of Software Engineering
 TitleSmall: Capstone Project, 2026–2027
@@ -13,7 +13,7 @@ TitleRight: Repository: https://github.com/nurashi/EDI-identifier
 TitleRight: Task board: https://edi-ide.youtrack.cloud/agiles/204-1/current
 Spacer:
 TitleSmall: Astana, 2026
----
+-->
 
 # PA1: Problem Definition and Related Work
 
@@ -330,7 +330,7 @@ Not produced by AI: the problem, the user discussions, the pilot and held-out co
 
 **How the output was checked.** Figures were traced to their files in the repository and every reference was opened before submission. Each member reviewed the sections they defend; the review of Section 4, for example, corrected the size of the held-out set, the selection criteria of the guides and the agreement threshold for the reference labels.
 
-**Prompt log.** Key prompts, translated into English, are listed in `ai-log.md`, submitted with this report.
+**Prompt log.** Key prompts are kept in the Capstone repository: <https://github.com/nurashi/EDI-identifier-capstone>.
 
 ## References
 
